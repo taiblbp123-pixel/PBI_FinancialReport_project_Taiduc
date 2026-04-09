@@ -1,6 +1,6 @@
 # Financial Report Dashboard
 
-This project focuses on building a comprehensive **financial reporting dashboard** to provide visibility into company performance across core financial statements and detailed revenue and receivables analysis.
+Finance leaders often deal with scattered reports, manual consolidation, and delayed visibility into key numbers. When income statements, cash flow, and balance sheet data sit in different files, it becomes hard to see risks early. This dashboard brings everything together in one clear executive view, helping leadership act faster and with confidence.
 
 The dashboard enables finance teams and business leaders to **monitor financial health, detect risks, and identify growth opportunities** through structured, multi-layered insights.
 
@@ -16,10 +16,10 @@ The dashboard enables finance teams and business leaders to **monitor financial 
 
 - **Who can use the report**:
 
-  * Finance Manager
-  * CFO / Financial Controller
-  * Business Analysts
-  * Executives
+  * CFOs and Finance Directors
+  * CEOs and Executive Teams
+  * Business Owners and Founders
+  * Finance Consultants and Advisory Firms
 
 - **Core Problem**:
 
@@ -38,7 +38,7 @@ The dashboard enables finance teams and business leaders to **monitor financial 
 
 
 - **Questions to Answer**
-    * Core Questions : “................ ?”
+    * Core Questions : "Is the company financially healthy, collecting payments on time, and growing revenue from the right sources?"
     * Detail Questions: below in the table:
 
 
