@@ -54,6 +54,9 @@ The dashboard enables finance teams and business leaders to **monitor financial 
 
 The Financial Report dashboard consists of multiple interactive views:
 
+- **Navigation Pane**: Quick access to all dashboard pages and filters
+  ![Navigation Pane](docs/gif/NagivationPane.png)
+
 - **Income Statement**: Track profitability with revenue, expenses, and net income
   ![Income Statement](docs/gif/IncomeStatement.gif)
 
@@ -72,8 +75,7 @@ The Financial Report dashboard consists of multiple interactive views:
 - **Financial Details**: Drill down into detailed financial transactions and line items
   ![Financial Details](docs/gif/FinancialDetails.gif)
 
-- **Navigation Pane**: Quick access to all dashboard pages and filters
-  ![Navigation Pane](docs/gif/NagivationPane.png)
+
 
 
 
